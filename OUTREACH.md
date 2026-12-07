@@ -3,6 +3,7 @@
 ## Filed
 | Date | Target | Item | URL | Status |
 |---|---|---|---|---|
+| 2026-12-07 | Frostbyrne/schmeh-triage | v1.0 release | https://github.com/Frostbyrne/schmeh-triage/releases/tag/v1.0 | published |
 
 ## Drafts (for the user or monitor to review; they need a human account or email)
 1. **Comment on Klaus Schmeh's Gun Wa post** (https://klausschmeh.net/still-unsolved-the-gun-wa-cryptogram/; the comment form requires a name and email)
