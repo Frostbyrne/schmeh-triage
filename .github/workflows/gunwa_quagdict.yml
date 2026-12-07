@@ -1,0 +1,25 @@
+name: gunwa-keyword-quagmire
+on:
+  workflow_dispatch:
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        part: ['00','01','02','03','04','05','06','07','08','09','10','11','12','13','null']
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc -O3 -march=native -o quagdict src/quagdict.c
+      - name: run
+        run: |
+          if [ "${{ matrix.part }}" = "null" ]; then CT=data/gunwa/ct81_shuffled.txt; KW=data/gunwa/kw_00; else CT=data/gunwa/ct81.txt; KW=data/gunwa/kw_${{ matrix.part }}; fi
+          timeout 1650 ./quagdict data/quadgrams_en.f32 $CT $KW 1 15 6 600 7 out.tsv || true
+          sort -t$'\t' -k4,4 -gr out.tsv | head -300 > top_${{ matrix.part }}.tsv
+          wc -l out.tsv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quag-${{ matrix.part }}
+          path: top_${{ matrix.part }}.tsv
