@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Calibrated attacks on unsolved ciphers from Schmeh's Top-50 list: Gun Wa (1889), Chinese gold bars, and more"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.1"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Frostbyrne/schmeh-triage"
