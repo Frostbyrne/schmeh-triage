@@ -1,5 +1,7 @@
 # schmeh-triage
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011770.svg)](https://doi.org/10.5281/zenodo.25011770)
+
 **Calibrated attacks on the unsolved ciphers still open from Klaus Schmeh's Top-50 list.**
 
 Write-up: **https://frostbyrne.github.io/schmeh-triage/**
